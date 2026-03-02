@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\vishn\OneDrive - Fairfax County Public Schools\CV\waldo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\vishn\OneDrive - Fairfax County Public Schools\CV\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{97A2DD5F-C6AA-3C8B-998B-E9162EC23DE5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

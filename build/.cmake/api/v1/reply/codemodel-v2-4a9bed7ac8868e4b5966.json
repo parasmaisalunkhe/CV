@@ -1,0 +1,1308 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "CV",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-Debug-f1bbf84b5af02d40a8d1.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Continuous::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Continuous-Debug-d16ed35ba9094963290e.json",
+					"name" : "Continuous",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Experimental::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Experimental-Debug-5c94a38f239cd6d1b34b.json",
+					"name" : "Experimental",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Nightly::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Nightly-Debug-c9217fa7b95f54157409.json",
+					"name" : "Nightly",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "NightlyMemoryCheck::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-NightlyMemoryCheck-Debug-bcd33f3192c3c9b4912f.json",
+					"name" : "NightlyMemoryCheck",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "XY::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-XY-Debug-f1167879d2eee0742132.json",
+					"name" : "XY",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-Debug-45afec77118488dc6dbe.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bricks::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bricks-Debug-52e1d24da83e58980948.json",
+					"name" : "bricks",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "camera::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-camera-Debug-08e8df560f3141404bf6.json",
+					"name" : "camera",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "canny::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-canny-Debug-636327fa3bcf01803ccc.json",
+					"name" : "canny",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "coin::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-coin-Debug-ce5a44d66be629aa90fa.json",
+					"name" : "coin",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "coinscv::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-coinscv-Debug-3766fad96a2bec17fc55.json",
+					"name" : "coinscv",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "current_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-current_file-Debug-c4de15d61b8b57a2fddd.json",
+					"name" : "current_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo-Debug-068a11dbade221c4e169.json",
+					"name" : "demo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dithering::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dithering-Debug-7286c028a0e15d168c6b.json",
+					"name" : "dithering",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hough::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hough-Debug-e9da1ec7432a61edfa1e.json",
+					"name" : "hough",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kmeans3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kmeans3-Debug-cd99418e0b3c262c319d.json",
+					"name" : "kmeans3",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kmeans3Color::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kmeans3Color-Debug-c04c5709831d5e370110.json",
+					"name" : "kmeans3Color",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mrt::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mrt-Debug-f15130162a01e1fe610b.json",
+					"name" : "mrt",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "onnxdigit::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-onnxdigit-Debug-c5e18f8f41c35cecd827.json",
+					"name" : "onnxdigit",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "redgreen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-redgreen-Debug-8a0e19b2c6091131608b.json",
+					"name" : "redgreen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rgb::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rgb-Debug-e92b8a157b2086379ad6.json",
+					"name" : "rgb",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "setGamefromImage::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-setGamefromImage-Debug-1fb75be005c6da3dbd2a.json",
+					"name" : "setGamefromImage",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "setgame::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-setgame-Debug-4379325c0f68005cbbe9.json",
+					"name" : "setgame",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "silhouette::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-silhouette-Debug-b564a1a4494b87dd733e.json",
+					"name" : "silhouette",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "slider::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-slider-Debug-feeda9d4755b53e2c884.json",
+					"name" : "slider",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sobelangle::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sobelangle-Debug-5b1c946d955bfc396d53.json",
+					"name" : "sobelangle",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "testing::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-testing-Debug-d8407bdc5c851c0d5fce.json",
+					"name" : "testing",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "waldo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-waldo-Debug-e149b3099d22d24f5adb.json",
+					"name" : "waldo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "waldocv::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-waldocv-Debug-5e2c01ed184ea6b3b8a4.json",
+					"name" : "waldocv",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "zr::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-zr-Debug-ebbe03f250c16bbf907e.json",
+					"name" : "zr",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "zrrrv2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-zrrrv2-Debug-ccf12a73b1c93a6ade24.json",
+					"name" : "zrrrv2",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Release-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "CV",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-Release-f1bbf84b5af02d40a8d1.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Continuous::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Continuous-Release-d16ed35ba9094963290e.json",
+					"name" : "Continuous",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Experimental::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Experimental-Release-5c94a38f239cd6d1b34b.json",
+					"name" : "Experimental",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Nightly::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Nightly-Release-c9217fa7b95f54157409.json",
+					"name" : "Nightly",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "NightlyMemoryCheck::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-NightlyMemoryCheck-Release-bcd33f3192c3c9b4912f.json",
+					"name" : "NightlyMemoryCheck",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "XY::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-XY-Release-134c4122015314785205.json",
+					"name" : "XY",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-Release-45afec77118488dc6dbe.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bricks::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bricks-Release-b14466cd456f5839d4cf.json",
+					"name" : "bricks",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "camera::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-camera-Release-f9b1645dd3bdfb1caf80.json",
+					"name" : "camera",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "canny::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-canny-Release-4d81c6b778566478de80.json",
+					"name" : "canny",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "coin::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-coin-Release-e8076d10a1e7fe1419ea.json",
+					"name" : "coin",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "coinscv::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-coinscv-Release-1cff09798cfd73070fd2.json",
+					"name" : "coinscv",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "current_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-current_file-Release-4a388b58331d3959f40e.json",
+					"name" : "current_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo-Release-49e8050f90b180c2dca9.json",
+					"name" : "demo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dithering::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dithering-Release-3df4dc05550af46630b9.json",
+					"name" : "dithering",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hough::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hough-Release-0e417a852554f32168b0.json",
+					"name" : "hough",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kmeans3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kmeans3-Release-a3ed879774a9c9e6ba66.json",
+					"name" : "kmeans3",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kmeans3Color::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kmeans3Color-Release-5b7a9af1514c8751572d.json",
+					"name" : "kmeans3Color",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mrt::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mrt-Release-a49888b22594a345e85a.json",
+					"name" : "mrt",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "onnxdigit::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-onnxdigit-Release-828c1207e51ec4644497.json",
+					"name" : "onnxdigit",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "redgreen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-redgreen-Release-cc93de7a518c4f203adf.json",
+					"name" : "redgreen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rgb::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rgb-Release-3b42c6275ccc57a2398b.json",
+					"name" : "rgb",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "setGamefromImage::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-setGamefromImage-Release-b2e3bd33f3472bab06e4.json",
+					"name" : "setGamefromImage",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "setgame::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-setgame-Release-1cf53ca2a650655b485d.json",
+					"name" : "setgame",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "silhouette::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-silhouette-Release-b97b63412480086f4aea.json",
+					"name" : "silhouette",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "slider::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-slider-Release-000db7ff6bb1a3b2fe70.json",
+					"name" : "slider",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sobelangle::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sobelangle-Release-a3ca7ca99f41493e1a2d.json",
+					"name" : "sobelangle",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "testing::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-testing-Release-11667eae73c7d8956373.json",
+					"name" : "testing",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "waldo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-waldo-Release-f92847e9dfe82e9732f4.json",
+					"name" : "waldo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "waldocv::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-waldocv-Release-080359c1fe00b47cdb0d.json",
+					"name" : "waldocv",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "zr::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-zr-Release-792ad3c82f8e6904bca8.json",
+					"name" : "zr",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "zrrrv2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-zrrrv2-Release-e5c97a59ff24465340da.json",
+					"name" : "zrrrv2",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-MinSizeRel-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31
+					]
+				}
+			],
+			"name" : "MinSizeRel",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "CV",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-MinSizeRel-f1bbf84b5af02d40a8d1.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Continuous::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Continuous-MinSizeRel-d16ed35ba9094963290e.json",
+					"name" : "Continuous",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Experimental::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Experimental-MinSizeRel-5c94a38f239cd6d1b34b.json",
+					"name" : "Experimental",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Nightly::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Nightly-MinSizeRel-c9217fa7b95f54157409.json",
+					"name" : "Nightly",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "NightlyMemoryCheck::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-NightlyMemoryCheck-MinSizeRel-bcd33f3192c3c9b4912f.json",
+					"name" : "NightlyMemoryCheck",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "XY::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-XY-MinSizeRel-0d326edee59d56dfaffa.json",
+					"name" : "XY",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-MinSizeRel-45afec77118488dc6dbe.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bricks::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bricks-MinSizeRel-f4f99eed8eaeb60ad13c.json",
+					"name" : "bricks",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "camera::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-camera-MinSizeRel-cbc8e0c335690a13bee3.json",
+					"name" : "camera",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "canny::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-canny-MinSizeRel-192311a13d6d031c3468.json",
+					"name" : "canny",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "coin::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-coin-MinSizeRel-95a87090afe057cc3c1b.json",
+					"name" : "coin",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "coinscv::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-coinscv-MinSizeRel-a77e3684305901a30997.json",
+					"name" : "coinscv",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "current_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-current_file-MinSizeRel-883b3ccb617e12260394.json",
+					"name" : "current_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo-MinSizeRel-b01a0e9a5a8fe93685a8.json",
+					"name" : "demo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dithering::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dithering-MinSizeRel-faecf79351a356fa004c.json",
+					"name" : "dithering",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hough::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hough-MinSizeRel-544abea30acb3c323f7a.json",
+					"name" : "hough",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kmeans3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kmeans3-MinSizeRel-8bc494020ef109f6c30d.json",
+					"name" : "kmeans3",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kmeans3Color::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kmeans3Color-MinSizeRel-9bfa7d6ffd24b4283dcd.json",
+					"name" : "kmeans3Color",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mrt::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mrt-MinSizeRel-c3cacb42005f38c9c948.json",
+					"name" : "mrt",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "onnxdigit::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-onnxdigit-MinSizeRel-ee4d4e1ff5cb9fcaec66.json",
+					"name" : "onnxdigit",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "redgreen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-redgreen-MinSizeRel-caa2e8451e2cdbb035f4.json",
+					"name" : "redgreen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rgb::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rgb-MinSizeRel-f62f46e1ecd6594d5c30.json",
+					"name" : "rgb",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "setGamefromImage::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-setGamefromImage-MinSizeRel-1336692d84158bb2a491.json",
+					"name" : "setGamefromImage",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "setgame::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-setgame-MinSizeRel-ea2f8304646ab5d27074.json",
+					"name" : "setgame",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "silhouette::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-silhouette-MinSizeRel-4e9d1349d23985e7449c.json",
+					"name" : "silhouette",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "slider::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-slider-MinSizeRel-584500d1050b5503933d.json",
+					"name" : "slider",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sobelangle::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sobelangle-MinSizeRel-0e3ba8ecb4c9ba46f82d.json",
+					"name" : "sobelangle",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "testing::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-testing-MinSizeRel-f3bde55ead99b71979a4.json",
+					"name" : "testing",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "waldo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-waldo-MinSizeRel-33d2e7d1de1c1670fa20.json",
+					"name" : "waldo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "waldocv::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-waldocv-MinSizeRel-7585e2677145b7c6fbaf.json",
+					"name" : "waldocv",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "zr::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-zr-MinSizeRel-7d65da41431fafa12a31.json",
+					"name" : "zr",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "zrrrv2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-zrrrv2-MinSizeRel-57d3e9d5b85772be3573.json",
+					"name" : "zrrrv2",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-RelWithDebInfo-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31
+					]
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "CV",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-RelWithDebInfo-f1bbf84b5af02d40a8d1.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Continuous::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Continuous-RelWithDebInfo-d16ed35ba9094963290e.json",
+					"name" : "Continuous",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Experimental::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Experimental-RelWithDebInfo-5c94a38f239cd6d1b34b.json",
+					"name" : "Experimental",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Nightly::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Nightly-RelWithDebInfo-c9217fa7b95f54157409.json",
+					"name" : "Nightly",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "NightlyMemoryCheck::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-NightlyMemoryCheck-RelWithDebInfo-bcd33f3192c3c9b4912f.json",
+					"name" : "NightlyMemoryCheck",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "XY::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-XY-RelWithDebInfo-0552be75ee515430c1d0.json",
+					"name" : "XY",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-RelWithDebInfo-45afec77118488dc6dbe.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bricks::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bricks-RelWithDebInfo-46a7374204719849b508.json",
+					"name" : "bricks",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "camera::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-camera-RelWithDebInfo-92b4bc0d74b2ddf04107.json",
+					"name" : "camera",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "canny::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-canny-RelWithDebInfo-e5cd48aa1cc03cd53301.json",
+					"name" : "canny",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "coin::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-coin-RelWithDebInfo-4beaa07ba97515326ef4.json",
+					"name" : "coin",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "coinscv::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-coinscv-RelWithDebInfo-33723434a59aae61fa12.json",
+					"name" : "coinscv",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "current_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-current_file-RelWithDebInfo-34aeac3b0b8e5985c30d.json",
+					"name" : "current_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo-RelWithDebInfo-45d4793d545e0d046b3d.json",
+					"name" : "demo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dithering::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dithering-RelWithDebInfo-5c9be30debe058403ee7.json",
+					"name" : "dithering",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hough::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hough-RelWithDebInfo-ba7c8f2976a8979f2f99.json",
+					"name" : "hough",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kmeans3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kmeans3-RelWithDebInfo-6a2e88f72782b02c83b5.json",
+					"name" : "kmeans3",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kmeans3Color::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kmeans3Color-RelWithDebInfo-1fc884fe96dfe7386d86.json",
+					"name" : "kmeans3Color",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mrt::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mrt-RelWithDebInfo-afcd0c0e12a75ce127ed.json",
+					"name" : "mrt",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "onnxdigit::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-onnxdigit-RelWithDebInfo-c741746b5063d2757cd3.json",
+					"name" : "onnxdigit",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "redgreen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-redgreen-RelWithDebInfo-1f2144fc3f5060f4c857.json",
+					"name" : "redgreen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rgb::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rgb-RelWithDebInfo-9ae9aa4d91fdb3c4336c.json",
+					"name" : "rgb",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "setGamefromImage::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-setGamefromImage-RelWithDebInfo-99664f626ba4028954fa.json",
+					"name" : "setGamefromImage",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "setgame::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-setgame-RelWithDebInfo-31b693a21c04e40b10e3.json",
+					"name" : "setgame",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "silhouette::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-silhouette-RelWithDebInfo-95775ad74806e23f0197.json",
+					"name" : "silhouette",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "slider::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-slider-RelWithDebInfo-9c18d5b1b5bce0b4a025.json",
+					"name" : "slider",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sobelangle::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sobelangle-RelWithDebInfo-c1eb3d4e629ae67f5f26.json",
+					"name" : "sobelangle",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "testing::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-testing-RelWithDebInfo-8ee31114c234ec970652.json",
+					"name" : "testing",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "waldo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-waldo-RelWithDebInfo-8e14b73b52166ca8eb2e.json",
+					"name" : "waldo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "waldocv::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-waldocv-RelWithDebInfo-42b2cc21f8d73190ac0f.json",
+					"name" : "waldocv",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "zr::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-zr-RelWithDebInfo-92c4532beebf9a86636a.json",
+					"name" : "zr",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "zrrrv2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-zrrrv2-RelWithDebInfo-dfab256b4e519fbde12e.json",
+					"name" : "zrrrv2",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/HARIT/OneDrive - Fairfax County Public Schools/CV/build",
+		"source" : "C:/Users/HARIT/OneDrive - Fairfax County Public Schools/CV"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

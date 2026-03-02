@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\HARIT\OneDrive - Fairfax County Public Schools\CV\build\CMakeFiles\27a265d6214e9c45308d5a7213d250bf\Continuous.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\HARIT\OneDrive - Fairfax County Public Schools\CV\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\HARIT\OneDrive - Fairfax County Public Schools\CV\build\CMakeFiles\Continuous" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{BFA48FD7-99CC-3256-956E-85D656B5D0B2}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

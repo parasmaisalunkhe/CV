@@ -1,0 +1,111 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "testing::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "sobelangle::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "rgb::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "mrt::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "coinscv::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "onnxdigit::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "hough::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "waldocv::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "XY::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "slider::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "redgreen::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "zrrrv2::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "camera::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "silhouette::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "kmeans3::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "demo::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "bricks::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "canny::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "zr::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "setGamefromImage::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "coin::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "waldo::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "kmeans3Color::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "current_file::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "setgame::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "dithering::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+	"isGeneratorProvided" : true,
+	"name" : "ALL_BUILD",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

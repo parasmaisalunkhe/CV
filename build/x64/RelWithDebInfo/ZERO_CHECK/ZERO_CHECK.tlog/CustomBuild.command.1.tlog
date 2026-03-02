@@ -1,0 +1,10 @@
+^C:\USERS\HARIT\ONEDRIVE - FAIRFAX COUNTY PUBLIC SCHOOLS\CV\BUILD\CMAKEFILES\27A265D6214E9C45308D5A7213D250BF\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/HARIT/OneDrive - Fairfax County Public Schools/CV" "-BC:/Users/HARIT/OneDrive - Fairfax County Public Schools/CV/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/HARIT/OneDrive - Fairfax County Public Schools/CV/build/CV.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

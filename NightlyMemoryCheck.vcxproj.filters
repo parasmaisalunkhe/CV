@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\vishn\OneDrive - Fairfax County Public Schools\CV\CMakeFiles\6a82f326d81b2c2cf6b6045a19722ec2\NightlyMemoryCheck.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\vishn\OneDrive - Fairfax County Public Schools\CV\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\vishn\OneDrive - Fairfax County Public Schools\CV\CMakeFiles\NightlyMemoryCheck" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{415962B0-3445-3EF3-A128-F0937FFAEDAC}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
